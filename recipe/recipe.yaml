@@ -2,8 +2,8 @@ schema_version: 1
 
 context:
   name: opentelemetry-configuration
-  version: "0.66b3"
-  sdk_version: "1.45.3"
+  version: "0.67b1"
+  sdk_version: "1.46.1"
 
 package:
   name: ${{ name }}
@@ -11,7 +11,7 @@ package:
 
 source:
   - url: https://files.pythonhosted.org/packages/source/o/opentelemetry-configuration/opentelemetry_configuration-${{ version }}.tar.gz
-    sha256: 8464f6e23154d5edf8f0f422a0803c2ff9ab690462c6acce54f08b2883cb6d0b
+    sha256: b23738950ae61a486ba4613ba1c74571f53cc4cdc98567ed69e61640aa1ecbaf
 
 build:
   number: 0
